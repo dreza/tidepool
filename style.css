@@ -1,0 +1,27 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #10262b;
+  color: #e4ece6;
+  font: 1.2rem/1.8 Georgia, serif;
+}
+
+main {
+  max-width: 30rem;
+  padding: 2rem;
+}
+
+h1 {
+  font-weight: normal;
+}
+
+a {
+  color: #8fc1b5;
+}
+
+footer {
+  margin-top: 3rem;
+  font-size: 0.9rem;
+}
